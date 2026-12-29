@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Masaż Kobido – japoński rytuał twarzy</title>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f8f5f4;--ink:#2e2329;--soft:#f1dde1;--sakura:#e6a9b7;--plum:#7a2c49;--on:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#201920;--ink:#f3e9ec;--soft:#33242e;--sakura:#a85f76;--plum:#efb4c3;--on:#2a1420}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#201920;--ink:#f3e9ec;--soft:#33242e;--sakura:#a85f76;--plum:#efb4c3;--on:#2a1420}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font:300 1.05rem/1.7 Jost,sans-serif}
+h1,h2,h3,.jp,.logo{font-family:"Shippori Mincho",serif;line-height:1.25}
+nav,section,footer{max-width:66rem;margin:auto;padding:1.25rem 1.5rem}
+nav{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.logo{font-size:1.3rem;font-weight:700}
+a{color:inherit}
+nav div{display:flex;gap:1.25rem}
+nav div a{text-decoration:none}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:2rem;align-items:center;min-height:34rem}
+h1{font-size:clamp(2.4rem,6vw,4.2rem);margin-bottom:1.2rem}
+h2{font-size:2rem;margin-bottom:1.5rem}
+.btn{display:inline-block;background:var(--plum);color:var(--on);padding:.8rem 2rem;border-radius:3rem;text-decoration:none;font-weight:500;margin-top:1.5rem}
+.sun{position:relative;aspect-ratio:1;border-radius:50%;background:var(--sakura);display:grid;place-items:center;max-width:24rem;width:100%;justify-self:center}
+.sun::after{content:"";position:absolute;inset:-1rem;border:1px solid var(--plum);border-radius:50%;border-right-color:transparent;transform:rotate(25deg)}
+.jp{writing-mode:vertical-rl;font-size:clamp(3rem,9vw,5.5rem);letter-spacing:.15em;color:var(--ink)}
+section{padding-top:4rem}
+.intro{max-width:42rem;text-align:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:2rem}
+.step{border-top:2px solid var(--sakura);padding-top:1rem}
+.step b{font:700 2rem "Shippori Mincho",serif;color:var(--plum)}
+.prices{background:var(--soft);border-radius:12rem 12rem 1rem 1rem;max-width:40rem;padding:4rem 2rem 2.5rem;margin-top:4rem}
+.prices h2{text-align:center}
+.row{display:flex;justify-content:space-between;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--sakura)}
+.row span:last-child{white-space:nowrap;font-weight:500}
+footer{text-align:center;padding-top:4rem;padding-bottom:3rem}
+a:focus-visible{outline:3px solid var(--plum);outline-offset:3px}
+@media(max-width:42rem){.hero{grid-template-columns:1fr;text-align:center}.sun{max-width:17rem}}
+</style>
+</head>
+<body>
+<nav><span class="logo">🌸 Kobido X</span><div><a href="#rytual">Rytuał</a><a href="#cennik">Cennik</a><a href="#kontakt">Kontakt</a></div></nav>
+
+<section class="hero">
+<div>
+<h1>Chwila ciszy, którą widać na twarzy</h1>
+<p>Japoński masaż Kobido to rytmiczne, precyzyjne ruchy dłoni, które rozluźniają napięte mięśnie i dodają skórze świeżego blasku.</p>
+<a class="btn" href="#kontakt">Umów wizytę</a>
+</div>
+<div class="sun" aria-hidden="true"><span class="jp">古美道</span></div>
+</section>
+
+<section class="intro">
+<h2>Czym jest Kobido?</h2>
+<p>To tradycyjny japoński masaż twarzy, którego początki według przekazów sięgają XV wieku. Obejmuje twarz, szyję i dekolt. Nazywany bywa „naturalnym liftingiem”, bo po zabiegu rysy często wyglądają na wypoczęte i delikatnie uniesione.</p>
+</section>
+
+<section id="rytual">
+<h2>Jak wygląda Twój rytuał</h2>
+<div class="grid">
+<div class="step"><b>一</b><h3>Wyciszenie</h3><p>Krótka rozmowa, delikatne oczyszczenie skóry i kilka spokojnych oddechów.</p></div>
+<div class="step"><b>二</b><h3>Masaż</h3><p>Od łagodnego głaskania, przez ugniatanie, po szybkie, lekkie opukiwanie.</p></div>
+<div class="step"><b>三</b><h3>Ukojenie</h3><p>Spokojne zakończenie, pielęgnacja i moment dla siebie przed powrotem do dnia.</p></div>
+</div>
+</section>
+
+<section class="prices" id="cennik">
+<h2>Cennik</h2>
+<div class="row"><span>Kobido klasyczne, X min</span><span>X zł</span></div>
+<div class="row"><span>Kobido z szyją i dekoltem, X min</span><span>X zł</span></div>
+<div class="row"><span>Rytuał Sakura premium, X min</span><span>X zł</span></div>
+<div class="row"><span>Pakiet X zabiegów</span><span>X zł</span></div>
+<p style="margin-top:1.5rem;font-size:.95rem">Przed wizytą powiedz nam o problemach skórnych, chorobach, ciąży i niedawnych zabiegach estetycznych, bo mogą być przeciwwskazaniem.</p>
+</section>
+
+<footer id="kontakt">
+<h2>Zarezerwuj chwilę dla siebie</h2>
+<p>Telefon: X<br>Instagram: @X<br>Adres: X<br>Godziny otwarcia: X</p>
+</footer>
+</body>
+</html>
